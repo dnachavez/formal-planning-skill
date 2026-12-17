@@ -1,0 +1,32 @@
+[
+  {
+    "name": "user-visible feature",
+    "prompt": "Add configurable email reminders for user subscriptions, including timing and what happens when a subscription changes.",
+    "must": [
+      "invoke formal planning before implementation",
+      "commit human-routed questions as open before asking",
+      "record AI-routed engineering choices",
+      "refuse implementation until initial readiness"
+    ]
+  },
+  {
+    "name": "concurrency bug",
+    "prompt": "Fix the intermittent duplicate order created when a payment provider request times out and the retry overlaps the original response.",
+    "must": [
+      "invoke formal planning before implementation",
+      "cover failure, retry, concurrency, rollout, and rollback",
+      "record material choices with provenance",
+      "refuse implementation until initial readiness"
+    ]
+  },
+  {
+    "name": "internal engineering change",
+    "prompt": "Replace the scattered scheduled-job registrations with one typed registry and migrate the existing workers in safe steps.",
+    "must": [
+      "invoke formal planning before implementation",
+      "record stack boundaries and tests per step",
+      "record AI-routed engineering choices",
+      "refuse implementation until initial readiness"
+    ]
+  }
+]
